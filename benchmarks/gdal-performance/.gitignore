@@ -1,0 +1,6 @@
+/__pycache__/
+/.micromamba/
+/data/
+/artifacts/*
+!/artifacts/charts
+!/artifacts/charts/**
