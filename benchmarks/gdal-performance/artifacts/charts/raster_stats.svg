@@ -1,0 +1,15 @@
+<svg width="480" height="188" viewBox="0 0 480 188" xmlns="http://www.w3.org/2000/svg">
+<style>text{font-family:Arial, sans-serif; font-size:12px;}</style>
+<text x="16" y="24" font-size="16" font-weight="bold">Raster Stats</text>
+<line x1="140" y1="40" x2="140" y2="148" stroke="#555" stroke-width="1"/>
+<rect x="140" y="40" width="300.0" height="24" fill="#4c78a8" rx="3" ry="3"/>
+<text x="132" y="56.0" text-anchor="end">3.9.0</text>
+<text x="446.0" y="56.0" fill="#333">0.20s</text>
+<rect x="140" y="76" width="295.8771858304226" height="24" fill="#4c78a8" rx="3" ry="3"/>
+<text x="132" y="92.0" text-anchor="end">3.8.5</text>
+<text x="441.8771858304226" y="92.0" fill="#333">0.20s</text>
+<rect x="140" y="112" width="282.01664335131284" height="24" fill="#4c78a8" rx="3" ry="3"/>
+<text x="132" y="128.0" text-anchor="end">3.7.3</text>
+<text x="428.01664335131284" y="128.0" fill="#333">0.19s</text>
+<text x="140" y="172" fill="#666">Max: 0.20s</text>
+</svg>
