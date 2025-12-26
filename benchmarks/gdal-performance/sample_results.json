@@ -2,49 +2,49 @@
   "3.9.0": {
     "raster_translate": {
       "success": true,
-      "elapsed_s": 0.20810809400018115,
+      "elapsed_s": 0.8368966540001566,
       "return_code": 0,
       "stdout": "Input file size is 514, 515\n0...10...20...30...40...50...60...70...80...90...100 - done.",
       "stderr": ""
     },
     "raster_warp": {
       "success": true,
-      "elapsed_s": 0.3121305280001252,
+      "elapsed_s": 2.5775764910004,
       "return_code": 0,
-      "stdout": "Creating output file that is 512P x 517L.\nProcessing /workspace/autoresearch/benchmarks/gdal-performance/data/cea.tif [1/1] : 0...10...20...30...40...50...60...70...80...90...100 - done.",
+      "stdout": "Creating output file that is 8192P x 8192L.\nProcessing /workspace/autoresearch/benchmarks/gdal-performance/data/cea.tif [1/1] : 0...10...20...30...40...50...60...70...80...90...100 - done.",
       "stderr": ""
     },
     "raster_resample": {
       "success": true,
-      "elapsed_s": 0.22650133100023595,
+      "elapsed_s": 0.41529336099983993,
       "return_code": 0,
       "stdout": "Input file size is 514, 515\n0...10...20...30...40...50...60...70...80...90...100 - done.",
       "stderr": ""
     },
     "raster_stats": {
       "success": true,
-      "elapsed_s": 0.20291850800003886,
+      "elapsed_s": 0.19913961700012806,
       "return_code": 0,
-      "stdout": "Driver: GTiff/GeoTIFF\nFiles: /workspace/autoresearch/benchmarks/gdal-performance/data/cea.tif\nSize is 514, 515\nCoordinate System is:\nPROJCRS[\"unnamed\",\n    BASEGEOGCRS[\"NAD27\",\n        DATUM[\"North American Datum 1927\",\n            ELLIPSOID[\"Clarke 1866\",6378206.4,294.978698213898,\n                LENGTHUNIT[\"metre\",1]]],\n        PRIMEM[\"Greenwich\",0,\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        ID[\"EPSG\",4267]],\n    CONVERSION[\"Lambert Cylindrical Equal Area\",\n        METHOD[\"Lambert Cylindrical Equal Area\",\n            ID[\"EPSG\",9835]],\n        PARAMETER[\"Latitude of 1st standard parallel\",33.75,\n            ANGLEUNIT[\"degree\",0.0174532925199433],\n            ID[\"EPSG\",8823]],\n        PARAMETER[\"Longitude of natural origin\",-117.333333333333,\n            ANGLEUNIT[\"degree\",0.0174532925199433],\n            ID[\"EPSG\",8802]],\n        PARAMETER[\"False easting\",0,\n            LENGTHUNIT[\"metre\",1],\n            ID[\"EPSG\",8806]],\n        PARAMETER[\"False northing\",0,\n            LENGTHUNIT[\"metre\",1],\n            ID[\"EPSG\",8807]]],\n    CS[Cartesian,2],\n        AXIS[\"easting\",east,\n            ORDER[1],\n            LENGTHUNIT[\"metre\",1,\n                ID[\"EPSG\",9001]]],\n        AXIS[\"northing\",north,\n            ORDER[2],\n            LENGTHUNIT[\"metre\",1,\n                ID[\"EPSG\",9001]]]]\nData axis to CRS axis mapping: 1,2\nOrigin = (-28493.166784412522247,4255884.543802191503346)\nPixel Size = (60.022136983193739,-60.022136983193739)\nMetadata:\n  AREA_OR_POINT=Area\nImage Structure Metadata:\n  INTERLEAVE=BAND\nCorner Coordinates:\nUpper Left  (  -28493.167, 4255884.544) (117d38'27.05\"W, 33d56'37.74\"N)\nLower Left  (  -28493.167, 4224973.143) (117d38'27.05\"W, 33d39'53.81\"N)\nUpper Right (    2358.212, 4255884.544) (117d18'28.38\"W, 33d56'37.74\"N)\nLower Right (    2358.212, 4224973.143) (117d18'28.38\"W, 33d39'53.81\"N)\nCenter      (  -13067.478, 4240428.844) (117d28'27.71\"W, 33d48'15.38\"N)\nBand 1 Block=514x15 Type=Byte, ColorInterp=Gray\n  Minimum=0.000, Maximum=255.000, Mean=103.149, StdDev=58.897\n  Metadata:\n    STATISTICS_MINIMUM=0\n    STATISTICS_MAXIMUM=255\n    STATISTICS_MEAN=103.14948811907\n    STATISTICS_STDDEV=58.897344713759\n    STATISTICS_VALID_PERCENT=100",
+      "stdout": "Driver: GTiff/GeoTIFF\nFiles: /workspace/autoresearch/benchmarks/gdal-performance/data/cea.tif\n       /workspace/autoresearch/benchmarks/gdal-performance/data/cea.tif.aux.xml\nSize is 514, 515\nCoordinate System is:\nPROJCRS[\"unnamed\",\n    BASEGEOGCRS[\"NAD27\",\n        DATUM[\"North American Datum 1927\",\n            ELLIPSOID[\"Clarke 1866\",6378206.4,294.978698213898,\n                LENGTHUNIT[\"metre\",1]]],\n        PRIMEM[\"Greenwich\",0,\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        ID[\"EPSG\",4267]],\n    CONVERSION[\"Lambert Cylindrical Equal Area\",\n        METHOD[\"Lambert Cylindrical Equal Area\",\n            ID[\"EPSG\",9835]],\n        PARAMETER[\"Latitude of 1st standard parallel\",33.75,\n            ANGLEUNIT[\"degree\",0.0174532925199433],\n            ID[\"EPSG\",8823]],\n        PARAMETER[\"Longitude of natural origin\",-117.333333333333,\n            ANGLEUNIT[\"degree\",0.0174532925199433],\n            ID[\"EPSG\",8802]],\n        PARAMETER[\"False easting\",0,\n            LENGTHUNIT[\"metre\",1],\n            ID[\"EPSG\",8806]],\n        PARAMETER[\"False northing\",0,\n            LENGTHUNIT[\"metre\",1],\n            ID[\"EPSG\",8807]]],\n    CS[Cartesian,2],\n        AXIS[\"easting\",east,\n            ORDER[1],\n            LENGTHUNIT[\"metre\",1,\n                ID[\"EPSG\",9001]]],\n        AXIS[\"northing\",north,\n            ORDER[2],\n            LENGTHUNIT[\"metre\",1,\n                ID[\"EPSG\",9001]]]]\nData axis to CRS axis mapping: 1,2\nOrigin = (-28493.166784412522247,4255884.543802191503346)\nPixel Size = (60.022136983193739,-60.022136983193739)\nMetadata:\n  AREA_OR_POINT=Area\nImage Structure Metadata:\n  INTERLEAVE=BAND\nCorner Coordinates:\nUpper Left  (  -28493.167, 4255884.544) (117d38'27.05\"W, 33d56'37.74\"N)\nLower Left  (  -28493.167, 4224973.143) (117d38'27.05\"W, 33d39'53.81\"N)\nUpper Right (    2358.212, 4255884.544) (117d18'28.38\"W, 33d56'37.74\"N)\nLower Right (    2358.212, 4224973.143) (117d18'28.38\"W, 33d39'53.81\"N)\nCenter      (  -13067.478, 4240428.844) (117d28'27.71\"W, 33d48'15.38\"N)\nBand 1 Block=514x15 Type=Byte, ColorInterp=Gray\n  Min=0.000 Max=255.000 \n  Minimum=0.000, Maximum=255.000, Mean=103.149, StdDev=58.897\n  Metadata:\n    STATISTICS_MAXIMUM=255\n    STATISTICS_MEAN=103.14948811907\n    STATISTICS_MINIMUM=0\n    STATISTICS_STDDEV=58.897344713759\n    STATISTICS_VALID_PERCENT=100",
       "stderr": ""
     },
     "vector_reproject": {
       "success": true,
-      "elapsed_s": 0.41812944200000857,
+      "elapsed_s": 0.9028905000000123,
       "return_code": 0,
       "stdout": "",
-      "stderr": "Warning 1: A geometry of type MULTIPOLYGON is inserted into layer ne_10m_admin_0_countries of geometry type POLYGON, which is not normally allowed by the GeoPackage specification, but the driver will however do it. To create a conformant GeoPackage, if using ogr2ogr, the -nlt option can be used to override the layer geometry type. This warning will no longer be emitted for this combination of layer and feature geometry type."
+      "stderr": ""
     },
     "vector_filter_africa": {
       "success": true,
-      "elapsed_s": 0.24819683000032455,
+      "elapsed_s": 0.3512341989999186,
       "return_code": 0,
       "stdout": "",
-      "stderr": "Warning 1: A geometry of type MULTIPOLYGON is inserted into layer ne_10m_admin_0_countries of geometry type POLYGON, which is not normally allowed by the GeoPackage specification, but the driver will however do it. To create a conformant GeoPackage, if using ogr2ogr, the -nlt option can be used to override the layer geometry type. This warning will no longer be emitted for this combination of layer and feature geometry type."
+      "stderr": ""
     },
     "vector_to_geojson": {
       "success": true,
-      "elapsed_s": 2.525357676999647,
+      "elapsed_s": 8.837209038999845,
       "return_code": 0,
       "stdout": "",
       "stderr": ""
@@ -53,49 +53,49 @@
   "3.8.5": {
     "raster_translate": {
       "success": true,
-      "elapsed_s": 0.2111183809997783,
+      "elapsed_s": 0.7776125799996407,
       "return_code": 0,
       "stdout": "Input file size is 514, 515\n0...10...20...30...40...50...60...70...80...90...100 - done.",
       "stderr": ""
     },
     "raster_warp": {
       "success": true,
-      "elapsed_s": 0.3048181700000896,
+      "elapsed_s": 2.490646849999848,
       "return_code": 0,
-      "stdout": "Creating output file that is 512P x 517L.\nProcessing /workspace/autoresearch/benchmarks/gdal-performance/data/cea.tif [1/1] : 0...10...20...30...40...50...60...70...80...90...100 - done.",
+      "stdout": "Creating output file that is 8192P x 8192L.\nProcessing /workspace/autoresearch/benchmarks/gdal-performance/data/cea.tif [1/1] : 0...10...20...30...40...50...60...70...80...90...100 - done.",
       "stderr": ""
     },
     "raster_resample": {
       "success": true,
-      "elapsed_s": 0.23178898600008324,
+      "elapsed_s": 0.4274853740002982,
       "return_code": 0,
       "stdout": "Input file size is 514, 515\n0...10...20...30...40...50...60...70...80...90...100 - done.",
       "stderr": ""
     },
     "raster_stats": {
       "success": true,
-      "elapsed_s": 0.2001298569998653,
+      "elapsed_s": 0.20975221799972132,
       "return_code": 0,
       "stdout": "Driver: GTiff/GeoTIFF\nFiles: /workspace/autoresearch/benchmarks/gdal-performance/data/cea.tif\n       /workspace/autoresearch/benchmarks/gdal-performance/data/cea.tif.aux.xml\nSize is 514, 515\nCoordinate System is:\nPROJCRS[\"unnamed\",\n    BASEGEOGCRS[\"NAD27\",\n        DATUM[\"North American Datum 1927\",\n            ELLIPSOID[\"Clarke 1866\",6378206.4,294.978698213898,\n                LENGTHUNIT[\"metre\",1]]],\n        PRIMEM[\"Greenwich\",0,\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        ID[\"EPSG\",4267]],\n    CONVERSION[\"Lambert Cylindrical Equal Area\",\n        METHOD[\"Lambert Cylindrical Equal Area\",\n            ID[\"EPSG\",9835]],\n        PARAMETER[\"Latitude of 1st standard parallel\",33.75,\n            ANGLEUNIT[\"degree\",0.0174532925199433],\n            ID[\"EPSG\",8823]],\n        PARAMETER[\"Longitude of natural origin\",-117.333333333333,\n            ANGLEUNIT[\"degree\",0.0174532925199433],\n            ID[\"EPSG\",8802]],\n        PARAMETER[\"False easting\",0,\n            LENGTHUNIT[\"metre\",1],\n            ID[\"EPSG\",8806]],\n        PARAMETER[\"False northing\",0,\n            LENGTHUNIT[\"metre\",1],\n            ID[\"EPSG\",8807]]],\n    CS[Cartesian,2],\n        AXIS[\"easting\",east,\n            ORDER[1],\n            LENGTHUNIT[\"metre\",1,\n                ID[\"EPSG\",9001]]],\n        AXIS[\"northing\",north,\n            ORDER[2],\n            LENGTHUNIT[\"metre\",1,\n                ID[\"EPSG\",9001]]]]\nData axis to CRS axis mapping: 1,2\nOrigin = (-28493.166784412522247,4255884.543802191503346)\nPixel Size = (60.022136983193739,-60.022136983193739)\nMetadata:\n  AREA_OR_POINT=Area\nImage Structure Metadata:\n  INTERLEAVE=BAND\nCorner Coordinates:\nUpper Left  (  -28493.167, 4255884.544) (117d38'27.05\"W, 33d56'37.74\"N)\nLower Left  (  -28493.167, 4224973.143) (117d38'27.05\"W, 33d39'53.81\"N)\nUpper Right (    2358.212, 4255884.544) (117d18'28.38\"W, 33d56'37.74\"N)\nLower Right (    2358.212, 4224973.143) (117d18'28.38\"W, 33d39'53.81\"N)\nCenter      (  -13067.478, 4240428.844) (117d28'27.71\"W, 33d48'15.38\"N)\nBand 1 Block=514x15 Type=Byte, ColorInterp=Gray\n  Min=0.000 Max=255.000 \n  Minimum=0.000, Maximum=255.000, Mean=103.149, StdDev=58.897\n  Metadata:\n    STATISTICS_MAXIMUM=255\n    STATISTICS_MEAN=103.14948811907\n    STATISTICS_MINIMUM=0\n    STATISTICS_STDDEV=58.897344713759\n    STATISTICS_VALID_PERCENT=100",
       "stderr": ""
     },
     "vector_reproject": {
       "success": true,
-      "elapsed_s": 0.40848301999994874,
+      "elapsed_s": 0.8891076459999567,
       "return_code": 0,
       "stdout": "",
-      "stderr": "Warning 1: A geometry of type MULTIPOLYGON is inserted into layer ne_10m_admin_0_countries of geometry type POLYGON, which is not normally allowed by the GeoPackage specification, but the driver will however do it. To create a conformant GeoPackage, if using ogr2ogr, the -nlt option can be used to override the layer geometry type. This warning will no longer be emitted for this combination of layer and feature geometry type."
+      "stderr": "Warning 1: Feature id 0 not preserved"
     },
     "vector_filter_africa": {
       "success": true,
-      "elapsed_s": 0.25104140999974334,
+      "elapsed_s": 0.33897138300017104,
       "return_code": 0,
       "stdout": "",
-      "stderr": "Warning 1: A geometry of type MULTIPOLYGON is inserted into layer ne_10m_admin_0_countries of geometry type POLYGON, which is not normally allowed by the GeoPackage specification, but the driver will however do it. To create a conformant GeoPackage, if using ogr2ogr, the -nlt option can be used to override the layer geometry type. This warning will no longer be emitted for this combination of layer and feature geometry type."
+      "stderr": ""
     },
     "vector_to_geojson": {
       "success": true,
-      "elapsed_s": 2.024741438000092,
+      "elapsed_s": 7.587064532999648,
       "return_code": 0,
       "stdout": "",
       "stderr": ""
@@ -104,52 +104,52 @@
   "3.7.3": {
     "raster_translate": {
       "success": true,
-      "elapsed_s": 0.21190632700017886,
+      "elapsed_s": 1.0285181549998015,
       "return_code": 0,
       "stdout": "Input file size is 514, 515\n0...10...20...30...40...50...60...70...80...90...100 - done.",
       "stderr": ""
     },
     "raster_warp": {
       "success": true,
-      "elapsed_s": 0.26336423700013256,
+      "elapsed_s": 2.858338817999993,
       "return_code": 0,
-      "stdout": "Creating output file that is 512P x 517L.\nProcessing /workspace/autoresearch/benchmarks/gdal-performance/data/cea.tif [1/1] : 0...10...20...30...40...50...60...70...80...90...100 - done.",
+      "stdout": "Creating output file that is 8192P x 8192L.\nProcessing /workspace/autoresearch/benchmarks/gdal-performance/data/cea.tif [1/1] : 0...10...20...30...40...50...60...70...80...90...100 - done.",
       "stderr": ""
     },
     "raster_resample": {
       "success": true,
-      "elapsed_s": 0.23448577099998147,
+      "elapsed_s": 0.690740576999815,
       "return_code": 0,
       "stdout": "Input file size is 514, 515\n0...10...20...30...40...50...60...70...80...90...100 - done.",
       "stderr": ""
     },
     "raster_stats": {
       "success": true,
-      "elapsed_s": 0.1907546550000916,
+      "elapsed_s": 0.2192502219995731,
       "return_code": 0,
       "stdout": "Driver: GTiff/GeoTIFF\nFiles: /workspace/autoresearch/benchmarks/gdal-performance/data/cea.tif\n       /workspace/autoresearch/benchmarks/gdal-performance/data/cea.tif.aux.xml\nSize is 514, 515\nCoordinate System is:\nPROJCRS[\"unnamed\",\n    BASEGEOGCRS[\"NAD27\",\n        DATUM[\"North American Datum 1927\",\n            ELLIPSOID[\"Clarke 1866\",6378206.4,294.978698213898,\n                LENGTHUNIT[\"metre\",1]]],\n        PRIMEM[\"Greenwich\",0,\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        ID[\"EPSG\",4267]],\n    CONVERSION[\"Lambert Cylindrical Equal Area\",\n        METHOD[\"Lambert Cylindrical Equal Area\",\n            ID[\"EPSG\",9835]],\n        PARAMETER[\"Latitude of 1st standard parallel\",33.75,\n            ANGLEUNIT[\"degree\",0.0174532925199433],\n            ID[\"EPSG\",8823]],\n        PARAMETER[\"Longitude of natural origin\",-117.333333333333,\n            ANGLEUNIT[\"degree\",0.0174532925199433],\n            ID[\"EPSG\",8802]],\n        PARAMETER[\"False easting\",0,\n            LENGTHUNIT[\"metre\",1],\n            ID[\"EPSG\",8806]],\n        PARAMETER[\"False northing\",0,\n            LENGTHUNIT[\"metre\",1],\n            ID[\"EPSG\",8807]]],\n    CS[Cartesian,2],\n        AXIS[\"easting\",east,\n            ORDER[1],\n            LENGTHUNIT[\"metre\",1,\n                ID[\"EPSG\",9001]]],\n        AXIS[\"northing\",north,\n            ORDER[2],\n            LENGTHUNIT[\"metre\",1,\n                ID[\"EPSG\",9001]]]]\nData axis to CRS axis mapping: 1,2\nOrigin = (-28493.166784412522247,4255884.543802191503346)\nPixel Size = (60.022136983193739,-60.022136983193739)\nMetadata:\n  AREA_OR_POINT=Area\nImage Structure Metadata:\n  INTERLEAVE=BAND\nCorner Coordinates:\nUpper Left  (  -28493.167, 4255884.544) (117d38'27.05\"W, 33d56'37.74\"N)\nLower Left  (  -28493.167, 4224973.143) (117d38'27.05\"W, 33d39'53.81\"N)\nUpper Right (    2358.212, 4255884.544) (117d18'28.38\"W, 33d56'37.74\"N)\nLower Right (    2358.212, 4224973.143) (117d18'28.38\"W, 33d39'53.81\"N)\nCenter      (  -13067.478, 4240428.844) (117d28'27.71\"W, 33d48'15.38\"N)\nBand 1 Block=514x15 Type=Byte, ColorInterp=Gray\n  Min=0.000 Max=255.000 \n  Minimum=0.000, Maximum=255.000, Mean=103.149, StdDev=58.897\n  Metadata:\n    STATISTICS_MAXIMUM=255\n    STATISTICS_MEAN=103.14948811907\n    STATISTICS_MINIMUM=0\n    STATISTICS_STDDEV=58.897344713759\n    STATISTICS_VALID_PERCENT=100",
       "stderr": ""
     },
     "vector_reproject": {
       "success": true,
-      "elapsed_s": 0.3972666230001778,
+      "elapsed_s": 1.185815084999831,
       "return_code": 0,
       "stdout": "",
-      "stderr": "Warning 1: A geometry of type MULTIPOLYGON is inserted into layer ne_10m_admin_0_countries of geometry type POLYGON, which is not normally allowed by the GeoPackage specification, but the driver will however do it. To create a conformant GeoPackage, if using ogr2ogr, the -nlt option can be used to override the layer geometry type. This warning will no longer be emitted for this combination of layer and feature geometry type."
+      "stderr": "Warning 1: Feature id 0 not preserved\nWarning 1: /workspace/autoresearch/benchmarks/gdal-performance/data/land/simplified-land-polygons-complete-3857/simplified_land_polygons.shp contains polygon(s) with rings with invalid winding order. Autocorrecting them, but that shapefile should be corrected using ogr2ogr for example."
     },
     "vector_filter_africa": {
       "success": true,
-      "elapsed_s": 0.23520552199988742,
+      "elapsed_s": 0.37101583499998014,
       "return_code": 0,
       "stdout": "",
-      "stderr": "Warning 1: A geometry of type MULTIPOLYGON is inserted into layer ne_10m_admin_0_countries of geometry type POLYGON, which is not normally allowed by the GeoPackage specification, but the driver will however do it. To create a conformant GeoPackage, if using ogr2ogr, the -nlt option can be used to override the layer geometry type. This warning will no longer be emitted for this combination of layer and feature geometry type."
+      "stderr": "Warning 1: /workspace/autoresearch/benchmarks/gdal-performance/data/land/simplified-land-polygons-complete-3857/simplified_land_polygons.shp contains polygon(s) with rings with invalid winding order. Autocorrecting them, but that shapefile should be corrected using ogr2ogr for example."
     },
     "vector_to_geojson": {
       "success": true,
-      "elapsed_s": 2.082482146000075,
+      "elapsed_s": 7.768972343000314,
       "return_code": 0,
       "stdout": "",
-      "stderr": ""
+      "stderr": "Warning 1: /workspace/autoresearch/benchmarks/gdal-performance/data/land/simplified-land-polygons-complete-3857/simplified_land_polygons.shp contains polygon(s) with rings with invalid winding order. Autocorrecting them, but that shapefile should be corrected using ogr2ogr for example."
     }
   },
   "_meta": {

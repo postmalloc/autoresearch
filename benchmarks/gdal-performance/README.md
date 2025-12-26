@@ -6,20 +6,20 @@ This benchmark suite measures a handful of common GDAL CLI workflows across the 
 
 The suite performs the following tasks for every GDAL version you request:
 
-1. **Raster translate (compression):** converts a small GeoTIFF to LZW-compressed GeoTIFF using `gdal_translate`.
-2. **Raster warp:** warps the same raster to Web Mercator (EPSG:3857) using `gdalwarp` with bilinear resampling.
-3. **Raster resample:** upsamples the raster to 200% resolution using cubic resampling via `gdal_translate`.
+1. **Raster translate (compression + upscale):** upscales the raster to ~8k x 8k and writes a LZW-compressed GeoTIFF via `gdal_translate`.
+2. **Raster warp (large output):** warps the raster to Web Mercator (EPSG:3857) with bilinear resampling and ~8k x 8k output.
+3. **Raster resample:** upsamples the raster by 16x (≈1600%) using cubic resampling via `gdal_translate`.
 4. **Raster statistics:** computes image statistics via `gdalinfo -stats`.
-5. **Vector reprojection:** reprojects a world countries layer into Web Mercator as a GeoPackage via `ogr2ogr`.
-6. **Vector filter (Africa):** filters the countries layer to the African continent into a GeoPackage.
-7. **Vector to GeoJSON:** exports the full countries layer to GeoJSON.
+5. **Vector reprojection:** reprojects global land polygons (simplified OSM dataset) into Web Mercator as a GeoPackage via `ogr2ogr`.
+6. **Vector filter (Africa):** filters the land dataset for African polygons into a GeoPackage.
+7. **Vector to GeoJSON:** exports the full land dataset to GeoJSON.
 
 ## Data sources
 
 Data are downloaded to `data/` on demand:
 
-- Raster: [`cea.tif`](https://download.osgeo.org/geotiff/samples/gdal_eg/cea.tif) (small sample GeoTIFF).
-- Vector: [`ne_10m_admin_0_countries.zip`](https://naturalearth.s3.amazonaws.com/10m/cultural/ne_10m_admin_0_countries.zip) (Natural Earth 1:10m countries).
+- Raster seed: [`cea.tif`](https://download.osgeo.org/geotiff/samples/gdal_eg/cea.tif) (small sample GeoTIFF) that is upscaled during benchmarks to produce ~8k outputs.
+- Vector: [Simplified land polygons](https://osmdata.openstreetmap.de/download/simplified-land-polygons-complete-3857.zip) (global OSM land mask, ~24 MB zipped).
 
 Both assets are lightweight (under ~6 MB combined) and can be cached after the first run.
 

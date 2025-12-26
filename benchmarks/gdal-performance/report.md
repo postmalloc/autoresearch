@@ -2,13 +2,13 @@
 
 | Task | 3.9.0 | 3.8.5 | 3.7.3 |
 | --- | --- | --- | --- |
-| raster translate | 0.21s | 0.21s | 0.21s |
-| raster warp | 0.31s | 0.30s | 0.26s |
-| raster resample | 0.23s | 0.23s | 0.23s |
-| raster stats | 0.20s | 0.20s | 0.19s |
-| vector reproject | 0.42s | 0.41s | 0.40s |
-| vector filter africa | 0.25s | 0.25s | 0.24s |
-| vector to geojson | 2.53s | 2.02s | 2.08s |
+| raster translate | 0.84s | 0.78s | 1.03s |
+| raster warp | 2.58s | 2.49s | 2.86s |
+| raster resample | 0.42s | 0.43s | 0.69s |
+| raster stats | 0.20s | 0.21s | 0.22s |
+| vector reproject | 0.90s | 0.89s | 1.19s |
+| vector filter africa | 0.35s | 0.34s | 0.37s |
+| vector to geojson | 8.84s | 7.59s | 7.77s |
 
 ## Notes
 - Each timing measures the wall clock duration of the corresponding GDAL command executed via the configured runner (Docker image or local GDAL binaries).

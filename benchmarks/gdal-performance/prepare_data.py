@@ -21,6 +21,10 @@ DATA_SOURCES = {
         "url": "https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_0_countries.zip",
         "sha256": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
     },
+    "simplified_land_polygons.zip": {
+        "url": "https://osmdata.openstreetmap.de/download/simplified-land-polygons-complete-3857.zip",
+        "sha256": "f0542bed6aef7727f8fca5058fb5f63261d75294ae6f4c9771b7ab5817647ae8",
+    },
 }
 
 ROOT = pathlib.Path(__file__).resolve().parent
@@ -78,6 +82,15 @@ def download_all() -> dict[str, dict[str, str]]:
         manifest["ne_10m_admin_0_countries"] = {
             "status": "extracted",
             "path": str((DATA_DIR / "countries").relative_to(ROOT)),
+        }
+
+    land_zip = DATA_DIR / "simplified_land_polygons.zip"
+    if land_zip.exists():
+        with zipfile.ZipFile(land_zip) as zf:
+            zf.extractall(DATA_DIR / "land")
+        manifest["simplified_land_polygons"] = {
+            "status": "extracted",
+            "path": str((DATA_DIR / "land" / "simplified-land-polygons-complete-3857").relative_to(ROOT)),
         }
 
     return manifest
